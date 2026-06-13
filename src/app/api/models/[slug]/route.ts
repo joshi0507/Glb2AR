@@ -20,7 +20,9 @@ export async function GET(
       return NextResponse.json({ error: "Model not found" }, { status: 404 });
     }
 
-    const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || "http://localhost:3000";
+    const host = req.headers.get("x-forwarded-host") || req.headers.get("host") || "localhost:3000";
+    const proto = req.headers.get("x-forwarded-proto") || "http";
+    const baseUrl = `${proto}://${host}`;
 
     const rawStorageUrl = model.storageUrl.startsWith("/uploads/")
       ? `/api/models/${model.slug}/file.glb`
