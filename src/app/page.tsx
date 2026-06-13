@@ -409,7 +409,7 @@ export default function HomePage() {
             }}
           >
             <span className="text-xs text-muted">
-              &copy; {new Date().getFullYear()} AR QR Generator. All rights reserved.
+              &copy; {new Date().getFullYear()} AR QR Generator by Tanishq Joshi. All rights reserved.
             </span>
             <div style={{ display: "flex", alignItems: "center", gap: "var(--space-4)" }}>
               <span className="text-xs text-subtle" style={{ display: "flex", alignItems: "center", gap: "4px" }}>
