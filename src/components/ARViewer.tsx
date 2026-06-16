@@ -200,7 +200,7 @@ export default function ARViewer({ model }: ARViewerProps) {
           src={model.storageUrl}
           alt={`3D model of ${model.name}`}
           ar="true"
-          ar-modes="webxr scene-viewer quick-look"
+          ar-modes="scene-viewer webxr quick-look"
           camera-controls="true"
           auto-rotate="true"
           shadow-intensity="1"
