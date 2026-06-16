@@ -76,7 +76,6 @@ const Model3DSchema = new Schema<IModel3D>(
 );
 
 // Indexes for performance
-Model3DSchema.index({ slug: 1 });
 Model3DSchema.index({ createdAt: -1 });
 
 // Force recompilation of model in development mode when schema changes
